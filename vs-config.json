@@ -22,26 +22,106 @@
     "workbench.startupEditor": "readme",
     "workbench.welcomePage.walkthroughs.openOnInstall": false,
     "editor.quickSuggestions": {
-        "strings": true
+        "strings": true,
     },
     "files.associations": {
-        "*.css": "tailwindcss"
+        "*.css": "tailwindcss",
     },
     "scss.validate": false,
     "git.enableSmartCommit": true,
     "workbench.tree.indent": 15,
     "workbench.tree.renderIndentGuides": "always",
     "workbench.colorCustomizations": {
-        "tree.indentGuidesStroke": "#05ef91"
+        "tree.indentGuidesStroke": "#05ef91",
     },
-    "javascript.preferences.quoteStyle": "single",
-    "typescript.preferences.quoteStyle": "single",
-    "prettier.singleQuote": true,
+    // "javascript.preferences.quoteStyle": "single",
+    // "typescript.preferences.quoteStyle": "single",
+    // "prettier.singleQuote": true,
     "editor.accessibilitySupport": "off",
     "css.lint.unknownAtRules": "ignore",
     "workbench.editorAssociations": {
         "*.copilotmd": "vscode.markdown.preview.editor",
-        "*.svg": "default"
+        "*.svg": "default",
     },
-    "tailwindCSS.experimental.configFile": "resources/styles/app.css"
+    "tailwindCSS.experimental.configFile": "resources/styles/app.css",
+    "editor.rulers": [80],
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 4,
+    "[markdown]": {
+        "editor.formatOnSave": false,
+    },
+    "[vue]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "vue": true,
+    },
+    "git.replaceTagsWhenPull": true,
+    "github.copilot.chat.commitMessageGeneration.instructions": [
+        {
+            "text": "Strictly follow the Conventional Commits 1.0.0 specification, excluding all rules related to breaking changes.",
+        },
+        {
+            "text": "Commits MUST be prefixed with a type, followed by OPTIONAL scope, and REQUIRED colon and space.",
+        },
+        {
+            "text": "Format: <type>[optional scope]: <description>",
+        },
+        {
+            "text": "The type MUST be a noun such as feat, fix, docs, style, refactor, perf, test, build, ci, chore.",
+        },
+        {
+            "text": "Use 'feat' when adding a new feature.",
+        },
+        {
+            "text": "Use 'fix' when fixing a bug.",
+        },
+        {
+            "text": "A scope MAY be provided and MUST be a noun describing a section of the codebase, surrounded by parentheses.",
+        },
+        {
+            "text": "A description MUST immediately follow the colon and space.",
+        },
+        {
+            "text": "The description MUST be lowercase, imperative mood, and MUST NOT end with a period.",
+        },
+        {
+            "text": "A longer body MAY be provided and MUST begin one blank line after the description.",
+        },
+        {
+            "text": "The body MAY contain multiple paragraphs separated by blank lines.",
+        },
+        {
+            "text": "One or more footers MAY be provided one blank line after the body.",
+        },
+        {
+            "text": "Each footer MUST consist of a token, followed by ': ' or ' #' separator, followed by a string value.",
+        },
+        {
+            "text": "Footer tokens MUST use hyphen instead of whitespace (e.g., Acked-by).",
+        },
+        {
+            "text": "Types other than feat and fix MAY be used.",
+        },
+        {
+            "text": "All units of information are NOT case sensitive.",
+        },
+    ],
+    "git.blame.editorDecoration.enabled": true,
+    "claudeCode.preferredLocation": "panel",
+    "yaml.disableSchemaDetection": [
+        "**/.github/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yml",
+        "**/.forgejo/workflows/*.yaml",
+    ],
+    "terminal.integrated.defaultLocation": "view",
 }
