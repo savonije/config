@@ -16,8 +16,8 @@ https://github.com/dwarvesf/hidden
 ## Magnet
 https://magnet.crowdcafe.com/
 
-## BeardedSpice
-https://beardedspice.github.io/
+## MacMediaKeys
+https://github.com/rayhatfield/mac-media-keys/
 
 ## Stats
 https://github.com/exelban/stats
